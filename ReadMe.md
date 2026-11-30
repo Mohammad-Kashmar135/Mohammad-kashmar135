@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="960" alt="Mohammad Bassam Kashmar — Full-Stack Developer" />
+</p>
+
 # Mohammad Bassam Kashmar
 
 **Junior Full-Stack Developer · React, Next.js, NestJS & React Native**
@@ -6,7 +10,7 @@ I build TypeScript applications across web and mobile, from user interfaces to R
 
 [LinkedIn](https://www.linkedin.com/in/mohammad-kashmar-623baa220) · [Email](mailto:mohammad.b.kashmar@gmail.com) · [ORCID](https://orcid.org/0009-0005-0914-3678)
 
-## Featured projects
+## ◈ Featured projects
 
 ### [Wathiq · واثق](https://github.com/Mohammad-Kashmar135/Wathiq)
 
@@ -24,7 +28,7 @@ Contributed development tasks and feature work to a **Next.js and NestJS** proje
 
 A **React, Redux Toolkit, and Express** app for discovering and saving educational and professional opportunities and browsing community posts.
 
-## Tech stack
+## ◇ Tech stack
 
 | Area | Technologies |
 | --- | --- |
@@ -34,6 +38,6 @@ A **React, Redux Toolkit, and Express** app for discovering and saving education
 | Developer tools | Git, GitHub, Postman, Swagger/OpenAPI |
 | Data analysis | Python, pandas, NumPy, scikit-learn, SPSS, Excel |
 
-## Data analysis and research
+## ◈ Data analysis and research
 
 I have three years of freelance data analysis experience, including data preparation, statistical analysis, reporting, and workflow automation in Python. My research contributions include [forecasting demand for health services in Syria](https://hdl.handle.net/2437/402641) and [an AI-based approach to evaluating creativity](https://kockakor.hu/docs/EBook_CreaConf2024.pdf#page=39).
