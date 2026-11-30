@@ -1,18 +1,39 @@
-# 💫 About Me:
-- 🔭 I’m currently working on **Full-Stack Web Application Projects**<br>- 👯 I’m looking to collaborate on **Web Apps using React, Next.js, Node.js, and Nest.JS**<br>- 🌱 I’m currently learning **NestJS and Next.js**<br>- 💬 Ask me about **Web Development, Frontend & Backend architecture, and building RESTful APIs**<br>- ⚡ Fun fact: **I can spend hours debugging a React state issue, only to realize I forgot to add a variable to the `useEffect` dependency array! 😅**
+# Mohammad Bassam Kashmar
 
+**Junior Full-Stack Developer · React, Next.js, NestJS & React Native**
 
-## 🌐 Socials:
- [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/MohammadBKashmar) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/MohammadBKashmar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MohammadKashmar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammad.b.kashmar@gmail.com) 
+I build TypeScript applications across web and mobile, from user interfaces to REST APIs and database-backed features. I completed the **Bytes for Future** full-stack internship at the **Aga Khan Foundation** (Aug–Dec 2026).
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mohammad-kashmar135&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mohammad-kashmar135&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mohammad-kashmar135&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[LinkedIn](https://www.linkedin.com/in/mohammad-kashmar-623baa220) · [Email](mailto:mohammad.b.kashmar@gmail.com) · [ORCID](https://orcid.org/0009-0005-0914-3678)
 
----
-[![](https://komarev.com/ghpvc/?username=mohammad-kashmar135&icon=4&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [Wathiq · واثق](https://github.com/Mohammad-Kashmar135/Wathiq)
+
+An Arabic platform that connects volunteers with verified organizations. I designed the visual identity and web and mobile interfaces, and built the right-to-left mobile app with **React Native and Expo**. Volunteers can browse events, apply to participate, and share QR-verifiable volunteer profiles.
+
+### [SmartShelf](https://github.com/Mohammad-Kashmar135/SmartShelf)
+
+A bilingual pharmacy inventory and medicine search platform. I built and documented the **NestJS** dashboard API, implemented stock-value and expired-inventory calculations, and worked on the **React** dashboard, pharmacy profile, and duty-schedule interfaces.
+
+### [B4F Board](https://github.com/Mohammad-Kashmar135/b4f-board-final)
+
+Contributed development tasks and feature work to a **Next.js and NestJS** project management app with issue tracking, sprints, and a drag-and-drop board.
+
+### [B4F Hub](https://github.com/Mohammad-Kashmar135/B4F-HUB-)
+
+A **React, Redux Toolkit, and Express** app for discovering and saving educational and professional opportunities and browsing community posts.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Web | TypeScript, JavaScript, React, Next.js, Redux Toolkit, Tailwind CSS |
+| Mobile | React Native, Expo |
+| Backend and databases | Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB, Prisma |
+| Developer tools | Git, GitHub, Postman, Swagger/OpenAPI |
+| Data analysis | Python, pandas, NumPy, scikit-learn, SPSS, Excel |
+
+## Data analysis and research
+
+I have three years of freelance data analysis experience, including data preparation, statistical analysis, reporting, and workflow automation in Python. My research contributions include [forecasting demand for health services in Syria](https://hdl.handle.net/2437/402641) and [an AI-based approach to evaluating creativity](https://kockakor.hu/docs/EBook_CreaConf2024.pdf#page=39).
