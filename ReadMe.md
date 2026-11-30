@@ -20,6 +20,14 @@ An Arabic platform that connects volunteers with verified organizations. I desig
 
 A bilingual pharmacy inventory and medicine search platform. I built and documented the **NestJS** dashboard API, implemented stock-value and expired-inventory calculations, and worked on the **React** dashboard, pharmacy profile, and duty-schedule interfaces.
 
+### [Cinema Booking Platform](https://github.com/Mohammad-Kashmar135/cinema-booking-platform)
+
+A bilingual cinema platform with seat selection, booking, QR ticket issuance and admission validation. Built with **React, TypeScript, NestJS, PostgreSQL and Prisma**.
+
+### [Football Pitch Booking System](https://github.com/Mohammad-Kashmar135/Football-Pitch-Booking-System)
+
+A pitch reservation app with live availability, server-side pricing and booking cancellation. Uses **React, NestJS and PostgreSQL**, with database constraints that prevent overlapping reservations.
+
 ### [B4F Board](https://github.com/Mohammad-Kashmar135/b4f-board-final)
 
 Contributed development tasks and feature work to a **Next.js and NestJS** project management app with issue tracking, sprints, and a drag-and-drop board.
