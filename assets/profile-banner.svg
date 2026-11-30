@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" role="img" aria-labelledby="title">
+<title id="title">Mohammad Bassam Kashmar — Full-stack development</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b132b"/><stop offset="1" stop-color="#23376b"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6889c1" opacity=".18"/></pattern>
+</defs>
+<style>
+.orbit {transform-origin:790px 125px;animation:swirl 18s linear infinite}
+@keyframes swirl {to {transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce) {.orbit {animation:none}}
+</style>
+<rect width="960" height="250" rx="26" fill="url(#bg)"/>
+<rect width="960" height="250" rx="26" fill="url(#grid)"/>
+<path d="M52 59h54" stroke="#63e6d3" stroke-width="4" stroke-linecap="round"/>
+<text x="52" y="126" fill="#f3f7ff" font-family="system-ui,sans-serif" font-weight="700" font-size="46">Mohammad Bassam Kashmar</text>
+<text x="54" y="173" fill="#b9c9ee" font-family="system-ui,sans-serif" font-size="24">Full-Stack Developer · Web &amp; Mobile</text>
+<g fill="none" stroke="#789fe8">
+<circle cx="790" cy="125" r="77" opacity=".55"/>
+<circle cx="790" cy="125" r="103" opacity=".3"/>
+<path d="m772 112-16 13 16 13m36-26 16 13-16 13m-13-37-10 48" stroke="#bcebe8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="orbit"><circle cx="867" cy="125" r="8" fill="#63e6d3"/><circle cx="713" cy="125" r="5" fill="#bba8ff"/><circle cx="790" cy="22" r="5" fill="#79a9ff"/></g>
+</svg>
